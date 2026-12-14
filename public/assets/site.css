@@ -1520,6 +1520,10 @@ html[data-ready] .map-load {
   flex-wrap: wrap;
   gap: .45rem 1.1rem;
 }
+.footer-credit {
+  align-self: center;
+  font-size: .78rem;
+}
 .social-list {
   display: flex;
   flex-wrap: wrap;

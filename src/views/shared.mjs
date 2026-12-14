@@ -145,6 +145,7 @@ export function footer(ctx) {
           <a href="${local('privacy')}">${h(l(pageNav.privacy, locale))}</a>
           <a href="${local('terms')}">${h(l(pageNav.terms, locale))}</a>
           <a href="/admin">${h(t.adminLogin)}</a>
+          <a class="footer-credit" href="https://opsagora.com/" lang="en" ${external}>Developed by OpsAgora</a>
         </div>
       </div>
     </footer>
